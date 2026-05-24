@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Order Success - Kashbelle</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f8f5f1;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+padding:20px;
+}
+
+/* SUCCESS BOX */
+
+.success-box{
+background:white;
+padding:35px 25px;
+border-radius:30px;
+width:100%;
+max-width:420px;
+text-align:center;
+box-shadow:0 4px 18px rgba(0,0,0,0.06);
+}
+
+/* LOGO */
+
+.logo{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+margin-bottom:20px;
+}
+
+.logo img{
+width:60px;
+height:60px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.logo span{
+font-size:26px;
+font-weight:600;
+color:#c7a27c;
+}
+
+/* SUCCESS ICON */
+
+.check{
+width:90px;
+height:90px;
+background:#e8f5e9;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:auto;
+font-size:42px;
+margin-bottom:20px;
+}
+
+/* TEXT */
+
+.success-box h1{
+font-size:30px;
+margin-bottom:12px;
+}
+
+.success-box p{
+color:#666;
+line-height:1.7;
+margin-bottom:25px;
+}
+
+/* ORDER INFO */
+
+.order-info{
+background:#f8f5f1;
+padding:18px;
+border-radius:20px;
+margin-bottom:25px;
+text-align:left;
+}
+
+.order-info p{
+margin-bottom:10px;
+font-size:14px;
+}
+
+/* BUTTONS */
+
+.buttons{
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.buttons button{
+padding:15px;
+border:none;
+border-radius:35px;
+font-size:15px;
+cursor:pointer;
+}
+
+.order-btn{
+background:black;
+color:white;
+}
+
+.shop-btn{
+background:#e7d8c9;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="success-box">
+
+<!-- LOGO -->
+
+<div class="logo">
+
+<img src="logo.jpg">
+
+<span>Kashbelle</span>
+
+</div>
+
+<!-- SUCCESS -->
+
+<div class="check">
+✅
+</div>
+
+<h1>Order Placed!</h1>
+
+<p>
+
+Your order has been placed successfully ✨
+
+Thank you for shopping with Kashbelle 💖
+
+</p>
+
+<!-- ORDER INFO -->
+
+<div class="order-info">
+
+<p>
+<b>Order ID:</b>
+KB45892
+</p>
+
+<p>
+<b>Payment:</b>
+Cash on Delivery
+</p>
+
+<p>
+<b>Estimated Delivery:</b>
+2-4 Days 🚚
+</p>
+
+</div>
+
+<!-- BUTTONS -->
+
+<div class="buttons">
+
+<button class="order-btn"
+onclick="viewOrders()">
+Track My Order
+</button>
+
+<button class="shop-btn"
+onclick="continueShopping()">
+Continue Shopping
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function viewOrders(){
+
+window.location.href =
+"orders.html";
+
+}
+
+function continueShopping(){
+
+window.location.href =
+"products.html";
+
+}
+
+</script>
+
+</body>
+</html>
